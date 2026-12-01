@@ -5,19 +5,19 @@ license = "PolyForm-Noncommercial-1.0.0"
 requires-python = ">=3.13"
 dependencies = [
     "alembic>=1.16",
-    "fastapi>=0.116",
-    "psycopg[binary]>=3.3.6",
-    "pydantic-settings>=2.16.2",
+    "fastapi>=0.165.0",
+    "psycopg[binary]>=3.3.9",
+    "pydantic-settings>=2.16.3",
     "pyjwt[crypto]>=2.15.1",
-    "sqlalchemy>=2.0.41",
+    "sqlalchemy>=2.1.9",
     "uvicorn[standard]>=0.54.0",
 ]
 
 [dependency-groups]
 dev = [
-    "httpx2>=2.16.0",
+    "httpx2>=2.16.2",
     "pytest>=9.2.0",
-    "ruff>=0.17.3",
+    "ruff>=0.17.6",
 ]
 
 [tool.uv]
